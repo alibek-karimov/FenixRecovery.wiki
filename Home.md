@@ -1,1 +1,1 @@
-[app](https://expo.dev/artifacts/eas/tnY6S7TuTq2VDW2hDdPEeg.aab)
+[apk](https://expo.dev/artifacts/eas/24tcKUKFSP9wGWJg4p9Uyi.apk)
